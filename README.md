@@ -1,0 +1,2 @@
+# maze
+generates a maze 
